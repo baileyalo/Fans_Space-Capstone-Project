@@ -16,12 +16,16 @@ import TeamRoute from "./components/TeamRoute";
 import FanRoute from "./components/FanRoute";
 
 function WalletBadge() {
-  const { account, isTeam, connected, connectWallet, loading } = useWeb3();
+  const { account, isTeam, connected, connectWallet, loading, connectionStatus, error } = useWeb3();
   if (!connected) {
     return (
-      <button type="button" className="wallet-btn" onClick={connectWallet} disabled={loading}>
-        {loading ? "Connecting…" : "Connect"}
-      </button>
+      <div className="wallet-connect">
+        <button type="button" className="wallet-btn" onClick={connectWallet} disabled={loading}>
+          {loading ? "Connecting…" : "Connect"}
+        </button>
+        {connectionStatus && <span className="wallet-connect-status" role="status">{connectionStatus}</span>}
+        {error && <span className="error-text wallet-connect-error" role="alert">{error}</span>}
+      </div>
     );
   }
   return (

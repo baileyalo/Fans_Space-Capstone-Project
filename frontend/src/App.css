@@ -46,6 +46,137 @@ li:hover {
   font-size: 0.9rem;
 }
 
+.wallet-connect {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.wallet-btn {
+  margin-left: 0;
+}
+
+.wallet-connect-status,
+.wallet-connect-error {
+  max-width: 360px;
+  font-size: 0.8rem;
+  text-align: right;
+}
+
+.wallet-page {
+  max-width: 720px;
+}
+
+.wallet-panel {
+  margin-top: 24px;
+  padding: 24px;
+  border: 1px solid #cde5cd;
+  border-radius: 20px;
+  background: #fff;
+}
+
+.wallet-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.wallet-panel-heading h3,
+.wallet-help h3 {
+  margin: 0 0 6px;
+  color: #176b3a;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.wallet-panel-heading p,
+.wallet-help p {
+  margin-bottom: 0;
+}
+
+.wallet-indicator {
+  flex: 0 0 12px;
+  width: 12px;
+  height: 12px;
+  margin-top: 7px;
+  border-radius: 50%;
+  background: #6c757d;
+}
+
+.wallet-indicator.is-connected {
+  background: #198754;
+  box-shadow: 0 0 0 4px rgba(25, 135, 84, 0.14);
+}
+
+.wallet-indicator.is-pending {
+  background: #d39e00;
+  box-shadow: 0 0 0 4px rgba(211, 158, 0, 0.14);
+}
+
+.wallet-action {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px 16px;
+  font-weight: 600;
+}
+
+.wallet-message {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #eaf5ee;
+  color: #176b3a;
+}
+
+.wallet-message-error {
+  background: #f8e9e9;
+  color: #9b1c1c;
+}
+
+.wallet-status {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #cde5cd;
+}
+
+.wallet-status p {
+  margin-bottom: 6px;
+}
+
+.wallet-detail-label {
+  color: #52705c;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.wallet-account {
+  overflow-wrap: anywhere;
+  font-family: monospace;
+}
+
+.wallet-role {
+  color: #176b3a;
+  font-weight: 700;
+}
+
+.wallet-help {
+  margin-top: 24px;
+  padding: 18px 20px;
+  border-left: 4px solid #198754;
+  border-radius: 0 12px 12px 0;
+  background: #eaf5ee;
+}
+
+.wallet-help p + p {
+  margin-top: 10px;
+}
+
+.wallet-reconnect {
+  margin-top: 16px;
+}
+
 .page-card {
   background: rgba(255, 255, 255, 0.93);
   border-radius: 50px;
